@@ -80,4 +80,4 @@ Claude Code sends full conversation history on every turn. Long sessions are a c
 
 ## 7. Reference
 * Model Configuration: https://code.claude.com/docs/en/model-config#adjust-effort-level
-* Manage costs effectively: https://docs.ai-driven.dev.zoi.tech/guides/claude-code/cost-optimization/
+* Manage costs effectively: https://code.claude.com/docs/en/costs
