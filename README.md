@@ -75,3 +75,9 @@ Claude Code sends full conversation history on every turn. Long sessions are a c
 
 * **Check Spend:** Run `/usage` (or `/cost`). Press `d` for 24-hour analytics or `w` for 7-day breakdowns.
 * **Target Benchmark:** Standard active usage averages **~$13/developer/day** ($150–$250/month).
+
+---
+
+## 7. Reference
+* Model Configuration: https://code.claude.com/docs/en/model-config#adjust-effort-level
+* Manage costs effectively: https://docs.ai-driven.dev.zoi.tech/guides/claude-code/cost-optimization/
